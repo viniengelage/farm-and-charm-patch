@@ -1,0 +1,5 @@
+FarmAndCharm-patched/
+FarmAndCharm-patched.jar
+*.class
+.gradle/
+build/
